@@ -1,4 +1,4 @@
-/* Bryce App shell, VERSION='1.0.3'
+/* Bryce App shell, VERSION='1.0.4'
    Home page, folders, saving, updates. Knows nothing about any particular sub app.
 
    App.folder({id,name,order,colour})
@@ -11,7 +11,7 @@
      open    kit=>({close,hide}), draws into kit.stage; both returned functions are optional
    The kit is described at makeKit below. */
 const App=(()=>{
-const VERSION='1.0.3',KEY='bryce-app:',RETURN=30*60e3;
+const VERSION='1.0.4',KEY='bryce-app:',RETURN=30*60e3;
 const $=id=>document.getElementById(id),main=$('main'),root=document.documentElement;
 const apps=[],folders=[];
 let at={view:'home'},live=null,liveId='';
@@ -152,6 +152,6 @@ return{add:a=>apps.push(a),folder:f=>folders.push(f),start};
 })();
 
 /* Folders. Games sits near the bottom of the home page, so give newer things an order below 90. */
-App.folder({id:'works-out',name:'Works Out',order:10,colour:'#b31a35'});
+App.folder({id:'works-out',name:'Works Out',order:10,colour:'#c9334f'});
 App.folder({id:'utilities',name:'Utilities',order:80,colour:'#7d5c2a'});
 App.folder({id:'games',name:'Games',order:90,colour:'#2d6c37'});

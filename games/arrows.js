@@ -1,4 +1,4 @@
-/* Arrows, VERSION='1.0.3' */
+/* Arrows, VERSION='1.0.4' */
 App.add({id:'arrows',name:'Arrows',folder:'games',order:3,
 theme:{bg:'#e4e9ff',ink:'#17205c',soft:'#515c9c',line:'#b7c1ee',card:'#fff'},
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#e4e9ff"/><g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 82V46h24V28" stroke="#2f49d1"/><path d="M42 80V64h22" stroke="#e0447c"/><path d="M82 22H66v24h14v14" stroke="#0f8f7e"/></g><path d="M46 10 34 28h24z" fill="#2f49d1"/><path d="M82 64 64 53v22z" fill="#e0447c"/><path d="M80 78 91 60H69z" fill="#0f8f7e"/></svg>`,
