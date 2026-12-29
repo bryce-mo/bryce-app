@@ -1,4 +1,4 @@
-/* Fit, VERSION='1.0.5' */
+/* Fit, VERSION='1.0.6' */
 App.add({id:'fit',name:'Fit',folder:'games',order:5,
 theme:{bg:'#e9def9',ink:'#34175c',soft:'#6b4f94',line:'#c5b0e6',card:'#fbf7ff'},
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#e9def9"/><g fill="#6d35c9"><rect x="11" y="63" width="24" height="24" rx="6"/><rect x="38" y="63" width="24" height="24" rx="6"/><rect x="65" y="63" width="24" height="24" rx="6"/><rect x="11" y="36" width="24" height="24" rx="6"/></g><g fill="#f0a020"><rect x="38" y="13" width="24" height="24" rx="6"/><rect x="65" y="13" width="24" height="24" rx="6"/><rect x="65" y="36" width="24" height="24" rx="6"/></g></svg>`,

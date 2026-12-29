@@ -1,4 +1,4 @@
-/* 2048, VERSION='1.0.5' */
+/* 2048, VERSION='1.0.6' */
 App.add({id:'2048',name:'2048',folder:'games',order:1,
 theme:{bg:'#f3e3bf',ink:'#3a2708',soft:'#7a5c2a',line:'#d5bb85',card:'#fff6e0'},
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#f3e3bf"/><g font-family="Gabarito" font-weight="800" font-size="30" text-anchor="middle"><rect x="11" y="11" width="37" height="37" rx="9" fill="#a98044"/><text x="29.500" y="40" fill="#fff">2</text><rect x="52" y="11" width="37" height="37" rx="9" fill="#dcc48f"/><rect x="11" y="52" width="37" height="37" rx="9" fill="#6f9a4e"/><text x="29.500" y="81" fill="#fff">4</text><rect x="52" y="52" width="37" height="37" rx="9" fill="#2d6c37"/><text x="70.500" y="81" fill="#fff">8</text></g></svg>`,

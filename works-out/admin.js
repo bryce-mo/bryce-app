@@ -1,4 +1,4 @@
-/* Works Out admin, VERSION='1.0.5'
+/* Works Out admin, VERSION='1.0.6'
    Runs the live game: puzzles, messages, testing and launch. Everything real lives on the Works Out server;
    this phone only keeps the key that lets it in. */
 App.add({id:'works-out-admin',name:'Admin',folder:'works-out',order:2,
