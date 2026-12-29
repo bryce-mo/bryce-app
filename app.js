@@ -1,4 +1,4 @@
-/* Bryce App shell, VERSION='1.0.2'
+/* Bryce App shell, VERSION='1.0.3'
    Home page, folders, saving, updates. Knows nothing about any particular sub app.
 
    App.folder({id,name,order,colour})
@@ -11,7 +11,7 @@
      open    kit=>({close,hide}), draws into kit.stage; both returned functions are optional
    The kit is described at makeKit below. */
 const App=(()=>{
-const VERSION='1.0.2',KEY='bryce-app:',RETURN=30*60e3;
+const VERSION='1.0.3',KEY='bryce-app:',RETURN=30*60e3;
 const $=id=>document.getElementById(id),main=$('main'),root=document.documentElement;
 const apps=[],folders=[];
 let at={view:'home'},live=null,liveId='';
