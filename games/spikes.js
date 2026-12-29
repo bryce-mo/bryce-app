@@ -1,4 +1,4 @@
-/* Spikes, VERSION='1.0.4' */
+/* Spikes, VERSION='1.0.5' */
 App.add({id:'spikes',name:'Spikes',folder:'games',order:2,
 theme:{bg:'#ffd9d2',ink:'#5b1022',soft:'#8f3a48',line:'#e79a95',card:'#fff0ed'},
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ffd9d2"/><path d="M100 2 78 15l22 13zM100 28 78 41l22 13zM100 72 78 85l22 13zM0 40l22 13L0 66z" fill="#d4364f"/><circle cx="48" cy="58" r="17" fill="#5b1022"/><circle cx="54" cy="53" r="6.500" fill="#fff"/><circle cx="56" cy="53" r="3" fill="#5b1022"/><g fill="#5b1022"><circle cx="30" cy="78" r="4.500"/><circle cx="20" cy="88" r="3"/></g></svg>`,
