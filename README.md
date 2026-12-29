@@ -1,1 +1,20 @@
-# bryce-app
+# Bryce App
+
+One home for the little apps I build for myself, at https://bryce-mo.github.io/bryce-app/
+
+Open it in Safari on the iPhone, then Share, Add to Home Screen. It works offline after the first visit and picks up new versions when there is a connection. Everything it saves stays on the phone.
+
+- `index.html`: the page, and the list of sub app files to load
+- `app.js`, `app.css`: the shell (home page, folders, saving, update button)
+- `games/`: the Games folder, one file per game
+- `sw.js`: offline copy and updates
+- `tools/release.mjs`: raises the version everywhere
+
+## Adding something
+
+1. Make a file such as `games/name.js` or `home/name.js`, starting with a `VERSION='…'` comment that matches the current version, and call `App.add({…})`. The options are listed at the top of `app.js`.
+2. Add its `<script>` line to `index.html`, above `App.start()`.
+3. For a new folder, add an `App.folder({…})` line at the end of `app.js`. Lower `order` numbers sit higher; Games is 90.
+4. Run `node tools/release.mjs`, then push to `main`.
+
+Phones only pick up a change when the version goes up, so do step 4 every time.
