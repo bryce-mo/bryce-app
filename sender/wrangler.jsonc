@@ -1,0 +1,10 @@
+{
+  "name": "bryce-notifier",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "observability": { "enabled": true },
+  // The only website allowed to use this sender
+  "vars": { "APP_ORIGIN": "https://bryce-mo.github.io" },
+  "durable_objects": { "bindings": [{ "name": "OUTBOX", "class_name": "Outbox" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Outbox"] }]
+}

@@ -31,3 +31,12 @@ self.addEventListener('fetch',e=>{
   const bare=u.origin+u.pathname,page=bare===BASE||bare===PAGE;if(!page&&bare!==ICON&&!/\.(js|css)$/.test(u.pathname)||bare.endsWith('/sw.js'))return;
   e.respondWith((async()=>{for(const v of await saved()){const r=await(await caches.open(PRE+v)).match(page?PAGE:bare===ICON?ICON:u.href);if(r)return r}return fetch(e.request)})());
 });
+/* Notifications. A push carries {title,body,app}, where app is the id of the sub app that a tap opens. */
+self.addEventListener('push',e=>{
+  let m={};try{m=e.data.json()}catch(x){}
+  e.waitUntil(self.registration.showNotification(m.title||'Bryce App',{body:m.body||'',icon:ICON,data:{app:m.app||''}}));
+});
+self.addEventListener('notificationclick',e=>{
+  e.notification.close();const app=e.notification.data?.app||'';
+  e.waitUntil((async()=>{const c=(await clients.matchAll({type:'window',includeUncontrolled:true})).find(c=>c.url.startsWith(BASE));if(!c)return clients.openWindow(BASE+(app&&'#'+app));if(app)c.postMessage({open:app});return c.focus()})());
+});

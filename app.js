@@ -1,4 +1,4 @@
-/* Bryce App shell, VERSION='1.0.0'
+/* Bryce App shell, VERSION='1.0.1'
    Home page, folders, saving, updates. Knows nothing about any particular sub app.
 
    App.folder({id,name,order,colour})
@@ -11,7 +11,7 @@
      open    kit=>({close,hide}), draws into kit.stage; both returned functions are optional
    The kit is described at makeKit below. */
 const App=(()=>{
-const VERSION='1.0.0',KEY='bryce-app:',RETURN=30*60e3;
+const VERSION='1.0.1',KEY='bryce-app:',RETURN=30*60e3;
 const $=id=>document.getElementById(id),main=$('main'),root=document.documentElement;
 const apps=[],folders=[];
 let at={view:'home'},live=null,liveId='';
@@ -132,13 +132,18 @@ async function ask(){
 }
 const newer=(a,b)=>{const x=a.split('.').map(Number),y=b.split('.').map(Number);for(let i=0;i<3;i++)if(x[i]!==y[i])return x[i]>y[i];return false};
 
+/* a tapped notification can name the sub app to open */
+const tapped=id=>apps.some(a=>a.id===id)&&{view:'app',id};
+
 function start(){
   /* iPhones drop web apps from memory quickly, so a recent visit picks up where it left off */
-  const was=load('_at');go(was&&Date.now()-was.t<RETURN?{view:was.view,id:was.id}:{view:'home'});
+  const was=load('_at'),want=tapped(location.hash.slice(1));if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+  go(want||(was&&Date.now()-was.t<RETURN?{view:was.view,id:was.id}:{view:'home'}));
   try{if(sessionStorage.getItem('ba-tried')===VERSION){sessionStorage.removeItem('ba-tried');toast('Updated to version '+VERSION)}}catch(e){}
   matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{if(at.view!=='app')paint()});
   if('serviceWorker'in navigator&&location.protocol.startsWith('http')){
     navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready).then(()=>checkUpdate()).catch(()=>{});
+    navigator.serviceWorker.addEventListener('message',e=>{const to=tapped(e.data?.open);if(to&&liveId!==to.id)go(to)});
     navigator.storage?.persist?.().catch(()=>{});
     addEventListener('online',()=>checkUpdate());addEventListener('offline',()=>{if(!pending)net='offline';paintSync()});document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});setInterval(swapIn,1500);
   }
@@ -147,4 +152,5 @@ return{add:a=>apps.push(a),folder:f=>folders.push(f),start};
 })();
 
 /* Folders. Games sits near the bottom of the home page, so give newer things an order below 90. */
+App.folder({id:'utilities',name:'Utilities',order:80,colour:'#7d5c2a'});
 App.folder({id:'games',name:'Games',order:90,colour:'#2d6c37'});
