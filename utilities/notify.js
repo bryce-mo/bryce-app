@@ -1,4 +1,4 @@
-/* Notifications tester, VERSION='1.0.6'
+/* Notifications tester, VERSION='1.0.7'
    Shows a notification from the phone itself, then real pushes from the small sender in /sender. */
 App.add({id:'notify',name:'Notifications',folder:'utilities',order:1,
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ecd9b4"/><path d="M50 20c-14 0-22 10-22 24 0 16-7 20-7 26h58c0-6-7-10-7-26 0-14-8-24-22-24z" fill="#2d6c37"/><path d="M41 75a9 9 0 0 0 18 0z" fill="#12331c"/><circle cx="72" cy="28" r="13" fill="#c2185b"/></svg>`,

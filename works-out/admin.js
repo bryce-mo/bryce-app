@@ -1,4 +1,4 @@
-/* Works Out admin, VERSION='1.0.6'
+/* Works Out admin, VERSION='1.0.7'
    Runs the live game: puzzles, messages, testing and launch. Everything real lives on the Works Out server;
    this phone only keeps the key that lets it in. */
 App.add({id:'works-out-admin',name:'Admin',folder:'works-out',order:2,
@@ -84,7 +84,7 @@ open(kit){
       <h3>Phones that can use this portal</h3>${d.devices.map(x=>`<div class="row"><span><b>${esc(x.name)}</b><small>Added ${show(x.added,{day:'numeric',month:'long'})}</small></span>${x.me?'<small>This phone</small>':`<button class="sm" data-unpair="${x.id}">Remove</button>`}</div>`).join('')}${code?`<p class="code">${code}</p><p>Type this into the portal on the other phone within 15 minutes.</p>`:'<button data-do="code" style="margin-top:12px">Connect another phone</button>'}
       <h3>Backup</h3><p>Save every puzzle to a file, or replace them all from one.</p><div class="two"><button data-do="export">Save a copy</button><button data-do="import">Load a copy</button></div><input id="file" type="file" accept=".json,application/json" hidden>`}};
   function person(){const p=d.players.find(p=>p.id===who);if(!p){who=null;return V.today()}
-    return `<h2>${esc(called(p))}</h2><p>${p.played?`${p.played} played, ${p.points} point${p.points===1?"":"s"}, ${p.streak} day streak.`:'No finished puzzles yet.'} Time zone ${esc(p.tz.replace(/_/g,' '))}. ${p.seen?`Last opened ${show(p.seen)}. `:''}Notifications ${p.notify===1?'on for every clue':p.notify===2?'on for the first clue':'off'}.</p>${p.guesses.length?`<p class="say">Today’s guesses: ${esc(p.guesses.join(', ').toLowerCase())}</p>`:''}
+    return `<h2>${esc(called(p))}</h2><p>${p.played?`${p.played} played, ${p.points} point${p.points===1?"":"s"}, ${p.streak} day streak.`:'No finished puzzles yet.'} Time zone ${esc(p.tz.replace(/_/g,' '))}. ${p.seen?`Last opened ${show(p.seen)}. `:''}Notifications ${p.notify===1?'on for every clue':p.notify===2?'on for the first clue':'off'}.${p.last?` The last one was sent ${new Date(p.last.at).toLocaleString('en-NZ',{weekday:'short',hour:'numeric',minute:'2-digit'})} and ${p.last.status<300?'accepted for delivery':`turned away (${p.last.status})`}.`:''}</p>${p.guesses.length?`<p class="say">Today’s guesses: ${esc(p.guesses.join(', ').toLowerCase())}</p>`:''}
     <div style="display:grid;gap:10px"><button data-do="message" ${p.notify?'':'disabled'}>Send a message</button>${p.guesses.length||p.done?'<button data-do="resetday">Reset today</button>':''}<button data-do="usetest">Test on this phone</button><button data-do="forget">Remove player</button><button data-do="unwho">Back</button></div>`}
   function draw(same){
     const y=same&&$('.pg')?.scrollTop||0;

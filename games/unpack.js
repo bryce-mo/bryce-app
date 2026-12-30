@@ -1,4 +1,4 @@
-/* Unpack, VERSION='1.0.6' */
+/* Unpack, VERSION='1.0.7' */
 App.add({id:'unpack',name:'Unpack',folder:'games',order:4,
 theme:{bg:'#0e4a52',ink:'#eafcf9',soft:'#9fd0cd',line:'#2f737a',card:'#17606a'},
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#0e4a52"/><path d="m50 12 32 18-32 18-32-18z" fill="#ffd58a"/><path d="m18 30 32 18v38L18 68z" fill="#f2a03d"/><path d="m82 30-32 18v38l32-18z" fill="#c9741a"/><path d="M34 74V54m-9 5 9-9 9 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="m58 66 16-9m-9-4 10 3-2 11" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="m41 33 18-6m-9-2 10 2-3 8" fill="none" stroke="#a4590c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,

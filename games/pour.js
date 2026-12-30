@@ -1,4 +1,4 @@
-/* Pour, VERSION='1.0.6' */
+/* Pour, VERSION='1.0.7' */
 App.add({id:'pour',name:'Pour',folder:'games',order:6,
 theme:{bg:'#251a3d',ink:'#f5efff',soft:'#b3a3d4',line:'#54437a',card:'#36285a'},
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#251a3d"/><g><path d="M14 52h18v24a9 9 0 0 1-18 0z" fill="#ff5d73"/><path d="M14 34h18v18H14z" fill="#ffc53d"/><path d="M41 34h18v42a9 9 0 0 1-18 0z" fill="#37c8ae"/><path d="M68 64h18v12a9 9 0 0 1-18 0z" fill="#ffc53d"/><path d="M68 46h18v18H68z" fill="#5b8cff"/></g><g fill="none" stroke="#f5efff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18v58a11 11 0 0 0 22 0V18M39 18v58a11 11 0 0 0 22 0V18M66 18v58a11 11 0 0 0 22 0V18"/></g></svg>`,
