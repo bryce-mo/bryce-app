@@ -1,4 +1,4 @@
-/* Drop, VERSION='1.0.8' */
+/* Drop, VERSION='1.0.9' */
 App.add({id:'drop',name:'Drop',folder:'games',order:8,
 theme:{bg:'#ffdc5e',ink:'#432c00',soft:'#6f5310',line:'#d9ae1f',card:'#fff8dd'},
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ffdc5e"/><path d="M10 34v56h80V34" fill="#fff6d2"/><path d="M50 6v22" stroke="#432c00" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 8"/><circle cx="34" cy="66" r="23" fill="#e8503a"/><path d="M12 60a23 23 0 0 1 43-3z" fill="#fff" opacity=".85"/><circle cx="72" cy="73" r="16" fill="#2a78d6"/><circle cx="72" cy="73" r="7" fill="#fff" opacity=".85"/><circle cx="67" cy="46" r="11" fill="#23a06b"/><path d="M10 34v56h80V34" fill="none" stroke="#432c00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`,

@@ -1,4 +1,4 @@
-/* Hexes, VERSION='1.0.8' */
+/* Hexes, VERSION='1.0.9' */
 App.add({id:'hexes',name:'Hexes',folder:'games',order:7,
 theme:{bg:'#dcefd6',ink:'#143a20',soft:'#47684f',line:'#a9cba4',card:'#f7fdf4'},
 icon:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#dcefd6"/><g stroke-linejoin="round" stroke-width="5"><path d="m31 60 20 9v14l-20 9-20-9V69z" fill="#1d5cb0" stroke="#1d5cb0"/><path d="m31 53 20 9v13l-20 9-20-9V62z" fill="#2f7de1" stroke="#2f7de1"/><path d="m69 60 20 9v14l-20 9-20-9V69z" fill="#b8740b" stroke="#b8740b"/><path d="m69 53 20 9v13l-20 9-20-9V62z" fill="#f5a524" stroke="#f5a524"/><path d="m50 32 20 9v14l-20 9-20-9V41z" fill="#a82a38" stroke="#a82a38"/><path d="m50 23 20 9v14l-20 9-20-9V32z" fill="#c93746" stroke="#c93746"/><path d="m50 14 20 9v13l-20 9-20-9V23z" fill="#ea5160" stroke="#ea5160"/></g></svg>`,

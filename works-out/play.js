@@ -1,4 +1,4 @@
-/* Works Out, the game itself, VERSION='1.0.8'
+/* Works Out, the game itself, VERSION='1.0.9'
    Just a window onto the real web app, so there is only ever one copy to look after. */
 App.add({id:'works-out',name:'Works Out',folder:'works-out',order:1,
 theme:{bg:'#ffffff',ink:'#2b161b',soft:'#75636a',line:'#e6dfe0',card:'#ffffff'},
